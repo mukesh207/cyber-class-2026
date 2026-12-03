@@ -30,6 +30,7 @@ Comprehensive technical study notes for the EC-Council **Certified Ethical Hacke
 | **18** | **IoT and OT Hacking** | ✅ Completed | UART/JTAG reversing, Binwalk firmware extraction, Purdue Model (L0-L5), Modbus TCP, Fortinet & Defender for IoT | [View Notes](./2026-10-31-ceh-advanced-domains-notes.md#6-module-18-iot--operational-technology-ot--scada--plc-security) |
 | **19** | **Cloud Computing & Containers** | ✅ Completed | Shared Responsibility Matrix, Envelope Encryption, Docker Socket & Privileged Breakouts, Microsoft Graph Abuse | [View Notes](./2026-10-31-ceh-advanced-domains-notes.md#7-module-19-cloud-computing-containers--identity-graph-exploitation) |
 | **20** | **Cryptography & Cryptanalysis** | ✅ Completed | COA/KPA/CPA/CCA models, Shor's/Grover's algorithms, NIST PQC Standards (ML-KEM, ML-DSA) | [View Notes](./2026-10-31-ceh-advanced-domains-notes.md#9-module-20-cryptanalysis--post-quantum-cryptography) |
+| **01–20** | **Complete CEH Tools Reference (All Modules + AI Tools)** | ✅ Completed | Purpose, protocol mechanics, practical use cases & CLI workflows for traditional & CEHv13 AI-powered tools across Modules 01–20 | [View Tools Guide](./ceh-v13-tools-reference.md) |
 
 ---
 
